@@ -1,0 +1,62 @@
+[
+    {
+        "name": "raj",
+        "roll": "99",
+        "marks": {
+            "Python": 98.0,
+            "Mathematics": 97.0,
+            "Data Science": 96.0,
+            "DBMS": 95.0,
+            "Computer Networks": 75.0
+        },
+        "total": 461.0,
+        "percentage": 92.2,
+        "grade": "O",
+        "status": "PASS"
+    },
+    {
+        "name": "ravi",
+        "roll": "119",
+        "marks": {
+            "Python": 85.0,
+            "Mathematics": 86.0,
+            "Data Science": 49.0,
+            "DBMS": 95.0,
+            "Computer Networks": 77.0
+        },
+        "total": 392.0,
+        "percentage": 78.4,
+        "grade": "A",
+        "status": "PASS"
+    },
+    {
+        "name": "preethi",
+        "roll": "556",
+        "marks": {
+            "Python": 100.0,
+            "Mathematics": 100.0,
+            "Data Science": 100.0,
+            "DBMS": 55.0,
+            "Computer Networks": 65.0
+        },
+        "total": 420.0,
+        "percentage": 84.0,
+        "grade": "A+",
+        "status": "PASS"
+    },
+    {
+        "name": "Gowtham Kumar M",
+        "roll": "889",
+        "marks": {
+            "Python": 99.0,
+            "Mathematics": 100.0,
+            "Data Science": 99.0,
+            "DBMS": 100.0,
+            "Computer Networks": 100.0
+        },
+        "total": 498.0,
+        "percentage": 99.6,
+        "grade": "O",
+        "status": "PASS"
+    }
+]
